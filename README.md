@@ -10,20 +10,19 @@ A tiny Python script that reads your text aloud, using the voice already on your
    pip install pyttsx3
    ```
 
-2. Save this as `speak.py`, with your own text:
+2. Download [`Text to Speech.py`](Text%20to%20Speech.py) and open it in any text editor. Put your text between the quotes:
 
    ```python
    import pyttsx3
-
    engine = pyttsx3.init()
-   engine.say("Hello! This is my computer speaking.")  # Your text
+   engine.say("Hello! This is my computer speaking.")     # Enter your text here
    engine.runAndWait()
    ```
 
-3. Run it with your sound on:
+3. Turn your sound on and run it from the folder it's in:
 
    ```bash
-   python speak.py
+   python "Text to Speech.py"
    ```
 
 On Linux, install eSpeak first, for example with `sudo apt install espeak-ng`.
@@ -36,10 +35,6 @@ Add these lines before `engine.say(...)`:
 engine.setProperty("rate", 150)    # Speed, in words per minute
 engine.setProperty("volume", 0.8)  # From 0 to 1
 ```
-
-## Where's the code?
-
-The original script, `Text to Speech.py`, is on the [`master` branch](https://github.com/vabxsen/Text-to-Speech/tree/master).
 
 ---
 
